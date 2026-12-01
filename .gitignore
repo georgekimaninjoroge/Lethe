@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.ptau
+circuits/**/*.r1cs
+circuits/**/*.sym
+circuits/**/*.wasm
+circuits/**/*_js/
+circuits/**/*.zkey
+circuits/**/*_vkey.json
+*.wtns

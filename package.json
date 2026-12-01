@@ -1,0 +1,41 @@
+{
+  "name": "lethe",
+  "version": "0.1.0",
+  "description": "Zero-knowledge proofs without the PhD. Pre-built circuits, browser-native, one import.",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "circuits"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "circuits:compile": "node scripts/compile-circuits.js",
+    "circuits:setup": "node scripts/setup-circuits.js"
+  },
+  "keywords": [
+    "zk-snarks",
+    "zero-knowledge",
+    "cryptography",
+    "privacy",
+    "browser",
+    "typescript"
+  ],
+  "author": "George Kimani Njoroge",
+  "license": "MIT",
+  "dependencies": {
+    "circomlib": "^2.0.5",
+    "snarkjs": "^0.7.6"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
