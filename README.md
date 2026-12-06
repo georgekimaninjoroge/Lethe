@@ -1,10 +1,6 @@
 # Lethe
 
-Lightweight ZK proofs with Circom and Groth16.
-
-Pre-built zk-SNARK circuits. Browser-native. One import.
-
-Existing ZK libraries make you learn Circom, run a trusted setup ceremony, manage `.zkey` files, and hand-write arithmetic circuits. Lethe ships pre-built circuits for the most common proof statements ... you just call `prove()`.
+Lightweight ZK proofs with Circom and Groth16.Pre-built zk-SNARK circuits. Browser-native. One import. Existing ZK libraries make you learn Circom, run a trusted setup ceremony, manage `.zkey` files, and hand-write arithmetic circuits. Lethe ships pre-built circuits for the most common proof statements ... you just call `prove()`.
 
 > ⚠️ **Status:** Lethe is an experimental library. Circuits have not undergone independent cryptographic audit. Do not use for production systems requiring formal security guarantees.
 
