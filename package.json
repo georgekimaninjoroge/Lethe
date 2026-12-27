@@ -11,6 +11,7 @@
   ],
   "scripts": {
     "build": "tsc",
+    "prepare": "tsc",
     "test": "jest",
     "circuits:compile": "node scripts/compile-circuits.js",
     "circuits:setup": "node scripts/setup-circuits.js"
