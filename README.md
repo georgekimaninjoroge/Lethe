@@ -8,8 +8,31 @@ Lightweight ZK proofs with Circom and Groth16.Pre-built zk-SNARK circuits. Brows
 
 ## Install
 
+Not on the npm registry (`lethe` name blocked by npm's typo-squat filter — too close to the existing `pathe` package). Get it from GitHub instead, three ways:
+
+**1. GitHub Release (recommended)** — download the prebuilt bundle from [Releases](https://github.com/georgekimaninjoroge/Lethe/releases), unzip, and import from the folder:
+
 ```bash
-npm install lethe
+curl -LO https://github.com/georgekimaninjoroge/Lethe/releases/download/v0.1.0/lethe-0.1.0.zip
+unzip lethe-0.1.0.zip
+```
+
+```ts
+import { prove, verify } from "./lethe-0.1.0/dist/index.js"
+```
+
+**2. Browser, zero install** — served straight off GitHub via jsDelivr, no build step:
+
+```html
+<script type="module">
+  import { prove, verify } from "https://cdn.jsdelivr.net/gh/georgekimaninjoroge/Lethe@v0.1.0/dist/index.esm.js"
+</script>
+```
+
+**3. Git install** (via npm CLI, but skips the npm *registry* entirely):
+
+```bash
+npm install github:georgekimaninjoroge/Lethe#v0.1.0
 ```
 
 ---
